@@ -223,6 +223,14 @@ export const insightsLocaleMap: Record<string, { en: string; es: string }> = {
     "en": "payment-service-providers-venezuela",
     "es": "proveedores-servicios-pago-venezuela"
   },
+  "preventa-viviendas-venezuela-ley-construccion-2026": {
+    "en": "venezuela-off-plan-home-sales-housing-law-2026",
+    "es": "preventa-viviendas-venezuela-ley-construccion-2026"
+  },
+  "venezuela-off-plan-home-sales-housing-law-2026": {
+    "en": "venezuela-off-plan-home-sales-housing-law-2026",
+    "es": "preventa-viviendas-venezuela-ley-construccion-2026"
+  },
   "reactivacion-hidrocarburos-electricidad-venezuela-eias-2026": {
     "en": "venezuela-oil-gas-electricity-reactivation-esia-2026",
     "es": "reactivacion-hidrocarburos-electricidad-venezuela-eias-2026"
