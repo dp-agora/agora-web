@@ -239,6 +239,14 @@ export const insightsLocaleMap: Record<string, { en: string; es: string }> = {
     "en": "venezuela-oil-gas-electricity-reactivation-esia-2026",
     "es": "reactivacion-hidrocarburos-electricidad-venezuela-eias-2026"
   },
+  "reforma-ley-sistema-electrico-venezuela-mercado-regulado-2026": {
+    "en": "venezuela-electricity-law-reform-regulated-market-2026",
+    "es": "reforma-ley-sistema-electrico-venezuela-mercado-regulado-2026"
+  },
+  "venezuela-electricity-law-reform-regulated-market-2026": {
+    "en": "venezuela-electricity-law-reform-regulated-market-2026",
+    "es": "reforma-ley-sistema-electrico-venezuela-mercado-regulado-2026"
+  },
   "regimen-facturacion-maquina-fiscal-venezuela-2026": {
     "en": "venezuela-invoicing-regime-fiscal-printer-2026",
     "es": "regimen-facturacion-maquina-fiscal-venezuela-2026"

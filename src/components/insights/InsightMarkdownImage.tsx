@@ -30,6 +30,7 @@ import { OfacVenezuelaOctober2026InfographicEmbed } from "@/components/insights/
 import { VenezuelaExportSimplificationInfographicEmbed } from "@/components/insights/VenezuelaExportSimplificationInfographicEmbed";
 import { VenezuelaCooperativesExonerationInfographicEmbed } from "@/components/insights/VenezuelaCooperativesExonerationInfographicEmbed";
 import { VenezuelaOffPlanHousingInfographicEmbed } from "@/components/insights/VenezuelaOffPlanHousingInfographicEmbed";
+import { VenezuelaElectricityLawReformInfographicEmbed } from "@/components/insights/VenezuelaElectricityLawReformInfographicEmbed";
 
 /** Markdown still references these paths as sentinels for embedded React graphics. */
 const COMMERCIAL_ARBITRATION_INFOGRAPHIC =
@@ -90,6 +91,8 @@ const VENEZUELA_COOPERATIVES_EXONERATION_2026 =
     "/images/insights/venezuela-cooperatives-income-tax-exoneration-decree-5442-2026.html";
 const VENEZUELA_OFF_PLAN_HOUSING_2026 =
     "/images/insights/venezuela-off-plan-home-sales-housing-law-2026.html";
+const VENEZUELA_ELECTRICITY_LAW_REFORM_2026 =
+    "/images/insights/venezuela-electricity-law-reform-regulated-market-2026.html";
 
 type Props = ImgHTMLAttributes<HTMLImageElement> & {
     node?: unknown;
@@ -409,6 +412,16 @@ export function InsightMarkdownImage({
     if (src === VENEZUELA_OFF_PLAN_HOUSING_2026) {
         return (
             <VenezuelaOffPlanHousingInfographicEmbed
+                locale={locale}
+                ariaLabel={alt ?? ""}
+                title={title}
+            />
+        );
+    }
+
+    if (src === VENEZUELA_ELECTRICITY_LAW_REFORM_2026) {
+        return (
+            <VenezuelaElectricityLawReformInfographicEmbed
                 locale={locale}
                 ariaLabel={alt ?? ""}
                 title={title}
