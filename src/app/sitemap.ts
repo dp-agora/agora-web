@@ -38,7 +38,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
         'lizeth-reyes',
         'jesus-garcia',
         'marco-gomez',
-        'raul-sancristobal',
         'rodrigo-colmenares',
         'andreina-flores',
         'fabiola-flores',

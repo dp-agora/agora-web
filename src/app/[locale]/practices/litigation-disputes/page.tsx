@@ -63,8 +63,7 @@ export default function LitigationDisputesPage() {
 
     const teamMembers = [
         { slug: "alvaro-posada", key: "alvaro", image: "/assets/team/alvaro-posada.webp" },
-        { slug: "marco-gomez", key: "marco", image: "/assets/team/marco-gomez.webp" },
-        { slug: "raul-sancristobal", key: "raul", image: "/assets/team/raul-sancristobal.webp" }
+        { slug: "marco-gomez", key: "marco", image: "/assets/team/marco-gomez.webp" }
     ];
 
     // JSON-LD Schema

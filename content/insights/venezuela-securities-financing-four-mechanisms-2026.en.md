@@ -10,7 +10,6 @@ slug: "venezuela-securities-financing-four-mechanisms-2026"
 translationSlug: "venezuela-securities-financing-four-mechanisms-2026"
 author: "Raúl Sancristóbal"
 authorTitle: "Legal Analysis"
-authorUrl: "/team/raul-sancristobal"
 category: "Banking & Capital Markets"
 tags: ["Venezuela", "Securities", "SUNAVAL", "Caracas Stock Exchange", "MOB", "CFB", "Securitization", "Debt issuance", "IPO", "Banking regulation"]
 readingTime: "11 min read"
