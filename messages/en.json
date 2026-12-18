@@ -322,10 +322,6 @@
                 "role": "Associate",
                 "bio": "Dayana Véliz is a distinguished lawyer who combines skills in law and finance to offer comprehensive solutions in the corporate sphere, including mergers and acquisitions and foreign investment management."
             },
-            "raul": {
-                "role": "Associate",
-                "bio": "Raúl Eduardo Sancristobal is a lawyer with experience advising on complex financial disputes, matters involving cross-border securities, custodian liability, and capital markets regulation."
-            },
             "rodrigo": {
                 "role": "Associate",
                 "bio": "Rodrigo Colmenares is a lawyer with experience in commercial law, complex litigation, and the application of emerging technologies in the legal field, including Fintech, Blockchain, and Smart Contracts."
@@ -574,20 +570,6 @@
             ],
             "office": "Caracas, Venezuela",
             "languages": "Spanish, English and Portuguese"
-        },
-        "raul-sancristobal": {
-            "overview": [
-                "Raúl Eduardo Sancristobal is a lawyer with experience advising on complex financial disputes, matters involving cross-border securities, custodian liability, and capital markets regulation.",
-                "His meticulous approach and ability to provide innovative legal solutions distinguish him as a versatile and highly competent professional in the financial sector."
-            ],
-            "experience": [
-                "Raúl is currently an Associate at Ágora Abogados, specializing in the areas of Banking, Finance, and Capital Markets."
-            ],
-            "education": [
-                "Lawyer, Universidad Católica Andrés Bello (2022)"
-            ],
-            "office": "Caracas, Venezuela",
-            "languages": "Spanish and English"
         },
         "maria-laura-armas": {
             "overview": [
@@ -981,11 +963,6 @@
                     "role": "Associate",
                     "focus": "Regulatory compliance and structured products documentation"
                 },
-                "raul": {
-                    "name": "Raúl Eduardo Sancristobal",
-                    "role": "Associate",
-                    "focus": "Financial disputes and capital markets regulation"
-                },
                 "dayana": {
                     "name": "Dayana Véliz",
                     "role": "Associate",
@@ -1207,11 +1184,6 @@
                     "name": "Dayana Véliz",
                     "role": "Senior Associate",
                     "focus": "Corporate transactions, mergers and acquisitions, and banking"
-                },
-                "raul": {
-                    "name": "Raúl Eduardo Sancristobal",
-                    "role": "Junior Associate",
-                    "focus": "Corporate documentation and transaction support"
                 },
                 "rodrigo": {
                     "name": "Rodrigo Colmenares",
@@ -2260,11 +2232,6 @@
                     "name": "Marco Gómez",
                     "role": "Senior Associate",
                     "focus": "OFAC licensing, due diligence, and transaction clearance"
-                },
-                "raul": {
-                    "name": "Raúl Sancristobal",
-                    "role": "Junior Associate",
-                    "focus": "Sanctions research, compliance monitoring, and documentation"
                 }
             }
         },
@@ -2420,11 +2387,6 @@
                     "name": "Marco Gómez",
                     "role": "Senior Associate",
                     "focus": "International arbitration and award enforcement"
-                },
-                "raul": {
-                    "name": "Raúl Sancristobal",
-                    "role": "Junior Associate",
-                    "focus": "Procedural strategy and litigation support"
                 }
             }
         },

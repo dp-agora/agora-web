@@ -322,10 +322,6 @@
                 "role": "Asociada",
                 "bio": "Dayana Véliz abogada destacada que combina habilidades en derecho y finanzas para ofrecer soluciones integrales en los ámbitos corporativos, fusiones y adquisiciones, y la gestión de inversiones extranjeras."
             },
-            "raul": {
-                "role": "Asociado",
-                "bio": "Raúl Eduardo Sancristobal es abogado con experiencia asesorando en disputas financieras complejas, asuntos relacionados con valores transfronterizos, responsabilidad de custodios y regulación del mercado de capitales."
-            },
             "rodrigo": {
                 "role": "Asociado",
                 "bio": "Rodrigo Colmenares es abogado con experiencia en derecho mercantil, litigios complejos y la aplicación de tecnologías emergentes en el ámbito legal, incluyendo Fintech, Blockchain y Smart Contracts."
@@ -574,20 +570,6 @@
             ],
             "office": "Caracas, Venezuela",
             "languages": "Español, Inglés y Portugués"
-        },
-        "raul-sancristobal": {
-            "overview": [
-                "Raúl Eduardo Sancristobal es abogado con experiencia asesorando en disputas financieras complejas, asuntos relacionados con valores transfronterizos, responsabilidad de custodios y regulación del mercado de capitales.",
-                "Su enfoque meticuloso y su capacidad para ofrecer soluciones jurídicas innovadoras lo distinguen como un profesional versátil y altamente competente en el sector financiero."
-            ],
-            "experience": [
-                "Actualmente, Raúl se desempeña como Asociado en Ágora Abogados, especializado en las áreas de Banca, Finanzas y Mercados de Capitales."
-            ],
-            "education": [
-                "Abogado, Universidad Católica Andrés Bello (2022)"
-            ],
-            "office": "Caracas, Venezuela",
-            "languages": "Español e Inglés"
         },
         "maria-laura-armas": {
             "overview": [
@@ -981,11 +963,6 @@
                     "role": "Asociado",
                     "focus": "Cumplimiento regulatorio y documentación de productos estructurados"
                 },
-                "raul": {
-                    "name": "Raúl Eduardo Sancristobal",
-                    "role": "Asociado",
-                    "focus": "Disputas financieras y regulación de mercados de capitales"
-                },
                 "dayana": {
                     "name": "Dayana Véliz",
                     "role": "Asociada",
@@ -1207,11 +1184,6 @@
                     "name": "Dayana Véliz",
                     "role": "Asociada Senior",
                     "focus": "Transacciones corporativas, fusiones y adquisiciones, y banca"
-                },
-                "raul": {
-                    "name": "Raúl Eduardo Sancristobal",
-                    "role": "Asociado Junior",
-                    "focus": "Documentación corporativa y apoyo transaccional"
                 },
                 "rodrigo": {
                     "name": "Rodrigo Colmenares",
@@ -2260,11 +2232,6 @@
                     "name": "Marco Gómez",
                     "role": "Asociado Senior",
                     "focus": "Licenciamiento OFAC, debida diligencia y aprobación de transacciones"
-                },
-                "raul": {
-                    "name": "Raúl Sancristobal",
-                    "role": "Asociado Junior",
-                    "focus": "Investigación de sanciones, monitoreo de cumplimiento y documentación"
                 }
             }
         },
@@ -2420,11 +2387,6 @@
                     "name": "Marco Gómez",
                     "role": "Asociado Senior",
                     "focus": "Arbitraje internacional y ejecución de laudos"
-                },
-                "raul": {
-                    "name": "Raúl Sancristobal",
-                    "role": "Asociado Junior",
-                    "focus": "Estrategia procesal y apoyo en litigios"
                 }
             }
         },

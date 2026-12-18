@@ -69,7 +69,6 @@ export default function CorporateMaPage() {
         { slug: "marco-gomez", key: "marco", image: "/assets/team/marco-gomez.webp" },
         { slug: "manuel-domingo", key: "manuel", image: "/assets/team/manuel-domingo.webp" },
         // Junior Associates
-        { slug: "raul-sancristobal", key: "raul", image: "/assets/team/raul-sancristobal.webp" },
         { slug: "rodrigo-colmenares", key: "rodrigo", image: "/assets/team/rodrigo-colmenares.webp" }
     ];
 

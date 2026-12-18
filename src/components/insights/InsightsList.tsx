@@ -19,7 +19,7 @@ const CATEGORY_IMAGE_MAP: Record<string, string> = {
 };
 
 const AVATAR_MAP: Record<string, string> = {
-    "jesus-mendoza": "/assets/team/jesus-mendoza.png",
+    "jesus-mendoza": "/assets/team/jesus-mendoza.webp",
     "jose-barnola": "/assets/team/jose-barnola.webp",
 };
 
